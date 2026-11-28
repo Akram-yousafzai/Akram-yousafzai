@@ -66,13 +66,4 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Akram-yousafzai&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akram-yousafzai&layout=compact&hide_border=true" alt="Top languages" height="160"/>
-</p>
-
----
-
 <p align="center">💬 Open to <b>Senior Laravel / Full Stack</b> roles — remote or on-site in Saudi Arabia & the Gulf.</p>
